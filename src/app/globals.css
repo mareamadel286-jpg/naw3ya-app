@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1d1d1f;
+  /* ألوان الهوية الخاصة بمنصتك */
+  --primary: #1e3a8a;    /* أزرق ملكي للمواد التعليمية */
+  --accent: #c5a059;     /* لون ذهبي مستوحى من الآثار */
+  --success: #059669;    /* أخضر للاختبارات */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  /* تعريف الألوان ككلاسات Tailwind */
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-success: var(--success);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a; /* كحلي غامق جداً */
+    --primary: #3b82f6;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* لضمان تجربة مستخدم ناعمة عند التحول للوضع الليلي */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
