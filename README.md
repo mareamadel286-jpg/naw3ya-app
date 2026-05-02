@@ -35,30 +35,7 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
-```
-naw3ya-app
-├─ AGENTS.md
-├─ CLAUDE.md
-├─ jsconfig.json
-├─ next.config.mjs
-├─ package-lock.json
-├─ package.json
-├─ postcss.config.mjs
-├─ public
-│  ├─ file.svg
-│  ├─ globe.svg
-│  ├─ next.svg
-│  ├─ vercel.svg
-│  └─ window.svg
-├─ README.md
-└─ src
-   └─ app
-      ├─ favicon.ico
-      ├─ globals.css
-      ├─ layout.js
-      └─ page.js
 
-```
 ```
 naw3ya-app
 ├─ AGENTS.md
